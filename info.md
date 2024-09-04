@@ -1,0 +1,30 @@
+svelte is a compilier
+sveltekit is the framework to build website. meta-framework
+is a reactive framework: updates components without refresh 
+accessibility and progressive enhancement can just be toggled by saying it's true
+
+folder-based routing
+no get and post route 
+a route has a server and component view
+
+vite is a package management system 
+
+if you want to host on Vercel you'll need to change the adapter-auto in the file svelte config
+
+run dev shows you a normal version of your site
+
+run build shows a complied version of your site 
+
+the static folder is the public folder
+the static folder also has the global CSS
+
+git lense plugin
+
+route has pages
+lib has components
+
+
+
+
+
+
