@@ -24,6 +24,30 @@ route has pages
 lib has components
 
 
+11-9-24
+
+PE 
+
+js
+client side rendering 
+client side refresh
+
+CSS
+@supports
+smooth scrolling
+feature detection 
+
+use onMount
+
+svelte animation
+tween
+motion 
+fade
+
+
+
+
+
 
 
 
