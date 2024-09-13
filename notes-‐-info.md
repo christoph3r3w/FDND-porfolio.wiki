@@ -18,7 +18,6 @@ run build shows a complied version of your site
 the static folder is the public folder
 
 
-
 the static folder also has the global CSS
 
 git lense plugin
@@ -57,6 +56,11 @@ he cares a lot about toegankelijkheid
 
 
 
+13-9-24
+code review 
+our way of planning is good, we can implement planning poker
+for the pull request add a before and after of the project with an image and code. 
+make a template for the pull request
 
 
 
