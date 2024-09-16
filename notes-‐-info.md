@@ -75,7 +75,10 @@ from, how to store data, what can the user do or not do, all the logical relatio
 
 do research on writing good user stories 
 
-task - write an epic (working method) with your team 
+task - write an epic (working method) with your team
+
+planning poker : learn about it 
+
 
 
 
