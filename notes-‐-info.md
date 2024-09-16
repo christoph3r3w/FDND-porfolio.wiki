@@ -62,6 +62,21 @@ our way of planning is good, we can implement planning poker
 for the pull request add a before and after of the project with an image and code. 
 make a template for the pull request
 
+16-9-24
+
+episch working method 
+
+you can break it down in stories 
+and assign the stories to the developers
+
+you can break a story down into user stories. to make the task more specific and create all the work that has to be done.
+make sure to ask yourself, the client, and a third party, every type of question on how an interface should work. 
+from, how to store data, what can the user do or not do, all the logical relations between buttons, pages, and components
+
+do research on writing good user stories 
+
+task - write an epic (working method) with your team 
+
 
 
 
