@@ -79,6 +79,11 @@ task - write an epic (working method) with your team
 
 planning poker : learn about it 
 
+18-9-24
+project choose 3:
+deliotte
+redpers
+drop & heal
 
 
 
