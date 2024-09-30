@@ -86,6 +86,39 @@ redpers
 drop & heal
 
 
+30-9-24
+explanation on the structure of a svelte project
+
+in src file heb je all the files that svelte need to load the page
+
+inlog system happens in the 'server file'
+
+.env file is where you store all your sensitive information
+.env.example is where you store the information of what you need to start the project
+
+vite is a build tool , just like bun or yarn 
+
+routing in svelte
+there are dynamic and static routes 
+
+you can also make an error page <.erroe.svelte>
+it pops up automatically when a route fails or when any type of error happens that doesn't disturb the svelte function self 
+
+loading data in svelte 
+
+binding
+
+you bind data to elements
+binding is reactivity for elements
+
+library 
+components go into the <lib> library
+
+
+
+
+
+
 
 
 
