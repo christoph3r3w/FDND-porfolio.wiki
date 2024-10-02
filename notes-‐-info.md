@@ -114,6 +114,18 @@ binding is reactivity for elements
 library 
 components go into the <lib> library
 
+2-10-24
+
+design critic
+
+the design should be 
+- understandable
+- thorough down to the detail
+- as little design as possible
+
+
+the issues that we are gonna give and get can be documented in the project board and are useful for portflow comuniseren 
+
 
 
 
