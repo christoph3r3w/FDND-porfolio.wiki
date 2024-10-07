@@ -126,6 +126,37 @@ the design should be
 
 the issues that we are gonna give and get can be documented in the project board and are useful for portflow comuniseren 
 
+7-10-24
+
+"software development is difficult"
+
+kos nan ku ta pertenense na software development 
+don't make me think
+rubber ducking = talking out the problem
+scrum
+
+specification-based paradigm 
+an iterative method for coding
+
+agile woodenschat
+
+minimal viable product 
+optimal viable product
+
+velocity = how many proper points you have burned during a sprint 
+
+continues integration 
+
+opdracht : 
+
+
+![Image](https://github.com/user-attachments/assets/cce86b3b-ba8a-47cc-b3d8-bb2bd401b69e)
+
+
+
+
+
+
 
 
 
