@@ -162,9 +162,9 @@ if you have the time to adjust or clean a code then do so
 - write good and clear comments for your code 
 - 
 
-verbeter slecte namen 
-opsplitsen vann grote functions
-delete redundant code 
+- verbeter slechte namen 
+- opsplitsen vann grote functions
+- delete redundant code 
 
 
 
