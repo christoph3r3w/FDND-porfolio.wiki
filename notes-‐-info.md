@@ -153,6 +153,20 @@ opdracht :
 ![Image](https://github.com/user-attachments/assets/cce86b3b-ba8a-47cc-b3d8-bb2bd401b69e)
 
 
+13-01-25 clean code
+
+if you have the time to adjust or clean a code then do so 
+
+- don't use abstract names for variables, functions, or other properties. names should reflect their function or purpose
+- write small functions that come together to have a complex function
+- write good and clear comments for your code 
+- 
+
+verbeter slecte namen 
+opsplitsen vann grote functions
+delete redundant code 
+
+
 
 
 
